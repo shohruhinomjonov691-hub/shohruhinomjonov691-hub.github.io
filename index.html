@@ -81,6 +81,11 @@ nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width
 .btn.pri:hover{transform:translateY(-2px);opacity:.92}
 .btn.sec{background:var(--chip)}
 .btn.sec:hover{background:var(--line);transform:translateY(-2px)}
+.resume-download{position:relative}
+.resume-download summary{cursor:pointer;list-style:none}
+.resume-download summary::-webkit-details-marker{display:none}
+.resume-menu{position:absolute;z-index:1;top:calc(100% + 8px);left:0;min-width:100%;display:flex;gap:6px;padding:6px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2)}
+.resume-menu .btn{flex:1;justify-content:center;padding:8px 10px}
 .meta{display:flex;gap:22px;margin-top:34px;color:var(--dim);font-size:14px;flex-wrap:wrap}
 .meta span{display:flex;gap:8px;align-items:center}
 
@@ -206,6 +211,10 @@ nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width
 .ci i{font-style:normal;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--line)}
 .ci small{display:block;color:var(--muted);font-size:12px}
 .ci .go{margin-left:auto;color:var(--dim)}
+.contact-downloads{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.contact-downloads h4{flex-basis:100%;font-size:15px}
+.contact-downloads .btn{gap:8px;padding:8px 12px}
+.contact-downloads small{color:var(--muted);font-weight:500;white-space:nowrap}
 footer{padding:50px 0 70px;color:var(--dim);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 /* palette */
@@ -272,6 +281,13 @@ html[lang=ko] body{word-break:keep-all}
       <div class="cta rv">
         <a class="btn pri" href="#work" data-ko="작업 보기 →">See the work →</a>
         <a class="btn sec" href="#contact" data-ko="연락하기">Get in touch</a>
+        <details class="resume-download">
+          <summary class="btn sec" data-ko="이력서 ↓">Resume ↓</summary>
+          <div class="resume-menu">
+            <a class="btn sec" href="/files/Shokhrukhbek_Inomjonov_Resume_EN.pdf" download target="_blank" rel="noopener" lang="en" aria-label="Resume (EN)">EN</a>
+            <a class="btn sec" href="/files/Shokhrukhbek_Inomjonov_Resume_KO.pdf" download target="_blank" rel="noopener" lang="ko" aria-label="이력서 (KO)">KO</a>
+          </div>
+        </details>
       </div>
       <div class="meta rv"><span data-ko="📍 서울 광진구">📍 Gwangjin-gu, Seoul</span><span data-ko="🎓 공학 석사 (AI 비즈니스)">🎓 M.S. Engineering (AI Business)</span><span data-ko="🪪 D-10 비자">🪪 D-10 visa</span></div>
     </div>
@@ -285,11 +301,11 @@ html[lang=ko] body{word-break:keep-all}
   </section>
 
   <div class="stats rv">
-    <div class="stat"><b data-n="7">0</b><span data-ko="직접 운영하는 앱">production apps I run</span></div>
-    <div class="stat"><b><span data-n="14">0</span>/14</b><span data-ko="샌드박스 시나리오 (최종 실행)">sandbox scenarios (final run)</span></div>
-    <div class="stat"><b data-n="505">0</b><span data-ko="CodeTrail 테스트 수">tests in CodeTrail</span></div>
-    <div class="stat"><b><span data-n="93.5" data-d="1">0</span>%</b><span data-ko="Food Lens 테스트 정확도">Food Lens test accuracy</span></div>
-    <div class="stat"><b data-n="626">0</b><span data-ko="IncidentPulse 통과 테스트">tests passing in IncidentPulse</span></div>
+    <div class="stat"><b data-n="7">7</b><span data-ko="직접 운영하는 앱">production apps I run</span></div>
+    <div class="stat"><b><span data-n="14">14</span>/14</b><span data-ko="샌드박스 시나리오 (최종 실행)">sandbox scenarios (final run)</span></div>
+    <div class="stat"><b data-n="505">505</b><span data-ko="CodeTrail 테스트 수">tests in CodeTrail</span></div>
+    <div class="stat"><b><span data-n="93.5" data-d="1">93.5</span>%</b><span data-ko="Food Lens 테스트 정확도">Food Lens test accuracy</span></div>
+    <div class="stat"><b data-n="626">626</b><span data-ko="IncidentPulse 통과 테스트">tests passing in IncidentPulse</span></div>
   </div>
 
   <div class="marq"><div id="marq"></div></div>
@@ -368,7 +384,7 @@ html[lang=ko] body{word-break:keep-all}
     <div class="eyebrow rv" data-ko="경력">Experience</div>
     <h2 class="rv" data-ko="경력 및 학력">Career & education</h2>
     <div class="tl2">
-      <div class="job rv"><div class="top"><h5 data-ko='Proxify <span>· 소프트웨어 & 에이전틱 AI 엔지니어</span>'>Proxify <span>· Software & Agentic AI Engineer</span></h5><time data-ko="2024년 4월 – 2026년 3월">Apr 2024 – Mar 2026</time></div>
+      <div class="job rv"><div class="top"><h5 data-ko='Proxify <span>· 풀스택 AI 엔지니어</span>'>Proxify <span>· Full-Stack AI Engineer</span></h5><time data-ko="2024년 4월 – 2026년 3월">Apr 2024 – Mar 2026</time></div>
         <ul><li data-ko="문서 Q&A / RAG 파이프라인(Node.js, FastAPI, OpenAI API, PostgreSQL/pgvector)을 의미 검색과 SSE 스트리밍으로 구축했습니다.">Built document Q&A / RAG pipelines (Node.js, FastAPI, OpenAI API, PostgreSQL/pgvector) with semantic search and SSE streaming.</li><li data-ko="React / Next.js 인터페이스와 JWT/OAuth2 기반 NestJS / Express REST·GraphQL API를 개발했습니다.">Developed React / Next.js interfaces and NestJS / Express REST & GraphQL APIs with JWT/OAuth2.</li><li data-ko="Linux VPS에서 Docker Compose, Nginx, GitHub Actions CI/CD를 구성했습니다.">Docker Compose, Nginx and GitHub Actions CI/CD on Linux VPS.</li></ul></div>
       <div class="job rv"><div class="top"><h5 data-ko='Novalab Tech <span>· 풀스택 개발자</span>'>Novalab Tech <span>· Full-Stack Developer</span></h5><time data-ko="2023년 3월 – 2024년 3월">Mar 2023 – Mar 2024</time></div>
         <ul><li data-ko="반응형 React 인터페이스와 PostgreSQL·MongoDB 기반 Node.js / Express REST API를 개발했습니다.">Responsive React interfaces and Node.js / Express REST APIs on PostgreSQL and MongoDB.</li><li data-ko="AI 지원 검색과 고객 지원 서비스를 UI에 연동했고, PM2 + Nginx로 배포했습니다.">Connected AI-assisted search and customer-support services to the UI; PM2 + Nginx deployment.</li></ul></div>
@@ -394,6 +410,13 @@ html[lang=ko] body{word-break:keep-all}
         <div class="ci"><i>📍</i><div data-ko="대한민국 서울 광진구<small>주소 · D-10 구직 비자</small>">Gwangjin-gu, Seoul, South Korea<small>Address · D-10 job-seeker visa</small></div></div>
         <a class="ci" href="https://github.com/shohruhinomjonov691-hub" target="_blank" rel="noopener"><i>🐙</i><div>github.com/shohruhinomjonov691-hub<small>GitHub</small></div><span class="go">↗</span></a>
         <a class="ci" href="https://www.linkedin.com/in/shohruh-inomjonov-70865843b" target="_blank" rel="noopener"><i>in</i><div>LinkedIn<small>shohruh-inomjonov</small></div><span class="go">↗</span></a>
+      </div>
+      <div class="contact-downloads" role="group" aria-labelledby="download-heading">
+        <h4 id="download-heading" data-ko="다운로드">Download</h4>
+        <a class="btn sec" href="/files/Shokhrukhbek_Inomjonov_Resume_EN.pdf" download target="_blank" rel="noopener"><span data-ko="이력서 (EN)">Resume (EN)</span></a>
+        <a class="btn sec" href="/files/Shokhrukhbek_Inomjonov_Resume_KO.pdf" download target="_blank" rel="noopener"><span data-ko="이력서 (KO)">Resume (KO)</span></a>
+        <a class="btn sec" href="/files/Shokhrukhbek_Inomjonov_Portfolio_EN.pdf" download target="_blank" rel="noopener"><span data-ko="포트폴리오 (EN)">Portfolio (EN)</span><small>PDF · 8.8 MB</small></a>
+        <a class="btn sec" href="/files/Shokhrukhbek_Inomjonov_Portfolio_KO.pdf" download target="_blank" rel="noopener"><span data-ko="포트폴리오 (KO)">Portfolio (KO)</span><small>PDF · 10.9 MB</small></a>
       </div>
     </div>
   </section>
@@ -456,7 +479,8 @@ document.addEventListener('mousemove',e=>{document.documentElement.style.setProp
 document.querySelectorAll('.pc').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg) translateY(-4px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
 
 // reveal + counters
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(cnt);io.unobserve(e.target)}),{threshold:.15});
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');if(!reducedMotion.matches)e.target.querySelectorAll('[data-n]').forEach(cnt);io.unobserve(e.target)}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 function cnt(el){const n=+el.dataset.n,d=+(el.dataset.d||0),t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1400),v=n*(1-Math.pow(1-k,3));el.textContent=v.toFixed(d);if(k<1)requestAnimationFrame(f)})(t0)}
 
